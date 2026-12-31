@@ -1,20 +1,1013 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Welcome to GlamourX.">
-    <title>GlamourX | Welcome</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GlamourX — Luxury. Design. Glamour. Execution. Reliability. Quality. Consortium of specialized companies from Slovenia delivering complete execution of interior spaces.">
+  <title>HOME | GlamourX</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add("js-enabled");
+      if (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        root.classList.add("intro-active");
+      }
+    })();
+  </script>
 </head>
 <body>
-    <main>
-        <h1>GlamourX</h1>
-        <p>Welcome to our website.</p>
-        <button id="hello-button">Živjo Igor</button>
-        <p id="message"></p>
-    </main>
+  <div class="intro-overlay" id="intro-overlay" aria-hidden="true">
+    <div class="intro-grid" aria-hidden="true">
+      <span class="intro-grid-v intro-grid-v1"></span>
+      <span class="intro-grid-v intro-grid-v2"></span>
+      <span class="intro-grid-h intro-grid-h1"></span>
+      <span class="intro-grid-h intro-grid-h2"></span>
+    </div>
+    <div class="intro-inner">
+      <div class="intro-mark">
+        <svg viewBox="-94 -38 188 192" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation">
+          <path pathLength="100" d="M88.4 38V5.1c0-1.3-1.6-2.5-2.8-2.8L.8-32.8c-.6-.3-1.9-.3-2.5 0L-86.8 2.3c-.9.3-1.9 1.6-1.9 2.8V38c0 1.3.6 2.5 1.9 2.8L-46 58l-40.8 17c-1.3.3-1.9 1.6-1.9 2.8v32.9c0 1.3.6 2.5 1.9 2.8L-2 148.6c.4.1 1 .3 1.3.3s.8-.1 1.2-.3l85.4-35.1c1.3-.6 2.8-1.6 2.8-2.8V77.9c0-1.3-1.6-2.5-2.8-2.8L44.4 58l41.4-17.1c1.3-.3 2.6-1.6 2.6-2.9zM-.8 111.1l-40.8-17.4L-.8 76.3 40 93.7-.8 111.1zm0-41.4L-29.3 58-.8 46.3 27.7 58-.8 69.7zm0-31.3L-41.6 21-.8 3.6 40 21-.8 38.4zM-3.3-1.8l-46.2 19.6-28.1-12 74.3-31v23.4zm51.8 19.6L3-1.8v-23.4L77.3 5.5 48.5 17.8zM-82.4 36.1V10.8l74.3 31.6-29.4 12.3-44.9-18.6zm73.1 37l-40.8 17.4-28.5-12 40.8-16.8 28.5 11.4zm-73.1 10.5l79.1 33.2v24.4l-79.1-32.3V83.6zM3 141.1v-24.4l79.1-33.2v25.3L3 141.1zm73.7-62.9l-28.5 12L7.4 73.1l28.5-11.7 40.8 16.8zM36.5 54.5L7.4 42.1 82 10.5v25.3L36.5 54.5z"></path>
+        </svg>
+      </div>
+      <div class="intro-wordmark">
+        <span class="intro-char" style="--i:0"><span>G</span></span><span class="intro-char" style="--i:1"><span>l</span></span><span class="intro-char" style="--i:2"><span>a</span></span><span class="intro-char" style="--i:3"><span>m</span></span><span class="intro-char" style="--i:4"><span>o</span></span><span class="intro-char" style="--i:5"><span>u</span></span><span class="intro-char" style="--i:6"><span>r</span></span><span class="intro-char" style="--i:7"><span>X</span></span>
+      </div>
+      <div class="intro-rule"></div>
+    </div>
+    <div class="intro-progress"><span></span></div>
+  </div>
 
-    <script src="script.js"></script>
+  <a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand-mark" href="#home" aria-label="GlamourX Home">
+        <svg viewBox="-88.7 -33.025 177.4 181.925" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation">
+          <path d="M88.4 38V5.1c0-1.3-1.6-2.5-2.8-2.8L.8-32.8c-.6-.3-1.9-.3-2.5 0L-86.8 2.3c-.9.3-1.9 1.6-1.9 2.8V38c0 1.3.6 2.5 1.9 2.8L-46 58l-40.8 17c-1.3.3-1.9 1.6-1.9 2.8v32.9c0 1.3.6 2.5 1.9 2.8L-2 148.6c.4.1 1 .3 1.3.3s.8-.1 1.2-.3l85.4-35.1c1.3-.6 2.8-1.6 2.8-2.8V77.9c0-1.3-1.6-2.5-2.8-2.8L44.4 58l41.4-17.1c1.3-.3 2.6-1.6 2.6-2.9zM-.8 111.1l-40.8-17.4L-.8 76.3 40 93.7-.8 111.1zm0-41.4L-29.3 58-.8 46.3 27.7 58-.8 69.7zm0-31.3L-41.6 21-.8 3.6 40 21-.8 38.4zM-3.3-1.8l-46.2 19.6-28.1-12 74.3-31v23.4zm51.8 19.6L3-1.8v-23.4L77.3 5.5 48.5 17.8zM-82.4 36.1V10.8l74.3 31.6-29.4 12.3-44.9-18.6zm73.1 37l-40.8 17.4-28.5-12 40.8-16.8 28.5 11.4zm-73.1 10.5l79.1 33.2v24.4l-79.1-32.3V83.6zM3 141.1v-24.4l79.1-33.2v25.3L3 141.1zm73.7-62.9l-28.5 12L7.4 73.1l28.5-11.7 40.8 16.8zM36.5 54.5L7.4 42.1 82 10.5v25.3L36.5 54.5z"></path>
+        </svg>
+        <span class="brand-wordmark">
+          <span>GlamourX</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About Us</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#terms">Terms of Business</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="section hero" id="home" aria-label="Hero">
+      <div class="container">
+        <h1 class="hero-title" aria-label="GlamourX">
+          <span class="hero-word" aria-hidden="true"><span class="hero-char" style="--i:0"><span>G</span></span><span class="hero-char" style="--i:1"><span>l</span></span><span class="hero-char" style="--i:2"><span>a</span></span><span class="hero-char" style="--i:3"><span>m</span></span><span class="hero-char" style="--i:4"><span>o</span></span><span class="hero-char" style="--i:5"><span>u</span></span><span class="hero-char" style="--i:6"><span>r</span></span><span class="hero-char" style="--i:7"><span>X</span></span></span>
+        </h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="hero-tagline">Luxury. Design. Glamour. Execution. Reliability. Quality.</p>
+        <a class="hero-scroll-btn" href="#about" aria-label="Scroll to About Us">
+          <svg viewBox="19 55.5 162 89" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation">
+            <path d="M181 63.5l-8-8-73 72-73-72-8 8 81 81 81-81z"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-heading-wrap reveal">
+          <h2 class="section-heading" id="about-heading">About Us</h2>
+        </div>
+
+        <article class="editorial-row reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">Who are we?</h3>
+            <div class="editorial-text">
+              <p>We are a consortium of specialized companies from Slovenia, united by a shared goal: delivering complete execution of interior spaces at the highest level of quality.</p>
+              <p>Our collaboration brings together carefully selected partners across key finishing trades - including natural stone, ceramics, parquet, carpentry, glazing, lighting, and bespoke interior elements. By combining our expertise, we provide a fully coordinated approach to the final stages of construction, from technical preparation to precise on-site execution.</p>
+              <p>Coming from strong technical and architectural backgrounds, we understand the complexity of modern projects and the importance of detail, timing, and coordination. Our role is to ensure that design intent is carried through to reality - without compromise.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="San Secondo — Architectural interior lighting">
+            <img src="./assets/images/305c32730a43_San-secondo-4-pipes-intra-lighting.jpg" alt="San-secondo-4-pipes-intra-lighting.jpg" width="905" height="445" loading="lazy">
+          </figure>
+        </article>
+
+        <article class="editorial-row reverse reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">What we do?</h3>
+            <div class="editorial-text">
+              <p>We work across a wide range of project scales, from high-end private residences to demanding commercial and hospitality interiors. Whether delivering a single material package or managing the complete interior fit-out, our focus remains the same: precision, reliability, and seamless execution.</p>
+              <p>By operating as a consortium, we simplify communication, reduce risk, and ensure accountability across all finishing works. For architects, investors, and contractors, this means a single, reliable partner capable of delivering fully realized interiors - efficiently and to the highest standards.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="Brown Residence — Bespoke residential fit-out">
+            <img src="./assets/images/2745213a65a5_Brown-Residence-2-Kalis-Intra-lighting.jpg" alt="Brown-Residence-2-Kalis-Intra-lighting.jpg" width="900" height="445" loading="lazy">
+          </figure>
+        </article>
+
+        <div class="stats-grid reveal" aria-label="Key figures">
+          <div class="stat-item">
+            <p class="stat-value" data-count-to="30" data-suffix="+">30+</p>
+            <p class="stat-label">Years of Experience</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-value" data-count-to="200" data-suffix="+">200+</p>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+          <div class="stat-item">
+            <p class="stat-value" data-count-to="10" data-suffix="+">10+</p>
+            <p class="stat-label">Contractors Appointed</p>
+          </div>
+        </div>
+
+        <div class="profile-row reveal" id="igor-gregorcic" role="region" aria-labelledby="igor-heading">
+          <div class="profile-card">
+            <div class="founder-photo-wrap">
+              <img class="founder-photo" src="./assets/images/igor-gregorcic.png" alt="Igor Gregorčič, CEO, M.Arch." width="179" height="180" loading="lazy">
+            </div>
+            <div class="profile-card-info">
+              <p class="profile-role">CEO</p>
+              <p class="profile-name">Igor Gregorčič,<br>M.Arch.</p>
+            </div>
+          </div>
+
+          <div class="profile-body">
+            <h3 class="editorial-title" id="igor-heading">Who is Igor Gregorčič</h3>
+            <div class="editorial-text">
+              <p>Born in 1965 in Ljubljana, Slovenia, Igor Gregorčič is an architect with more than three decades of professional experience, defined by precision, material understanding, and long-term architectural thinking.</p>
+              <p>He graduated from the Faculty of Architecture in Ljubljana in 1994 and has since worked as an independent architect within his own practice. His work spans a wide range of projects, including private villas, residential buildings, hotels, monasteries, and office spaces. In addition to architectural design, he has led full project management processes, coordinating all phases of planning and execution.</p>
+              <p>Since 2010, his practice has focused on the design and realization of projects in natural stone, where architectural clarity meets material expertise. This specialization reflects a deep understanding of stone as a structural, expressive, and enduring architectural material.</p>
+              <p>Alongside professional practice, Igor Gregorčič is active in education. In 2025 and 2026, he lectured on stone architecture at the Faculty of Design in Ljubljana, sharing applied knowledge and experience with future designers and architects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-heading-wrap reveal">
+          <h2 class="section-heading" id="services-heading">Services</h2>
+        </div>
+
+        <article class="editorial-row reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">1. Technical design &amp;<br>execution planning</h3>
+            <div class="editorial-text">
+              <p>We develop highly detailed execution drawings and technical solutions that translate architectural intent into precise, buildable systems. Our work bridges the gap between design and construction, ensuring that every concept is resolved into clear, actionable documentation.</p>
+              <p>Our scope includes material detailing, connection design, tolerance definition, and full interdisciplinary coordination across all relevant trades. We carefully consider constructability, sequencing, and on-site conditions, aligning technical solutions with real-world execution requirements.</p>
+              <p>By addressing complexity early in the process, we minimize risks, prevent costly revisions, and ensure seamless communication between architects, engineers, and contractors. The result is a coherent, well-coordinated system that delivers clarity, feasibility, and full readiness for accurate and efficient on-site execution.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="San Secondo — Technical detailing &amp; luminaire integration">
+            <img src="./assets/images/3d90b8012c18_San-secondo-5-pipes-camay-intra-lighting.jpg" alt="San-secondo-5-pipes-camay-intra-lighting.jpg" width="905" height="445" loading="lazy">
+          </figure>
+        </article>
+
+        <div class="service-chevron" aria-hidden="true">
+          <svg viewBox="19 55.5 162 89" xmlns="http://www.w3.org/2000/svg"><path d="M181 63.5l-8-8-73 72-73-72-8 8 81 81 81-81z"></path></svg>
+        </div>
+
+        <article class="editorial-row reverse reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">2. Quality control &amp; final delivery</h3>
+            <div class="editorial-text">
+              <p>We implement a systematic approach to quality control throughout all phases of execution, extending through to final project handover. Our process is structured, consistent, and aligned with both technical requirements and architectural expectations.</p>
+              <p>This includes ongoing inspections, precise tolerance verification, detailed evaluation of finishes, and proactive identification and resolution of any defects. Each stage is carefully monitored to ensure that workmanship, material performance, and installation accuracy meet the defined specifications.</p>
+              <p>Beyond compliance, our focus is on preserving the integrity of the original design intent. By maintaining a high level of control and attention to detail, we ensure that the final result not only meets technical standards but also achieves the intended aesthetic quality - delivering a refined, cohesive outcome on site.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="Eyen Villa Mara — Precision finish verification">
+            <img src="./assets/images/5a936080fce5_Eyen-Villa-Mara-Intra-lighting-1.jpg" alt="Eyen-Villa-Mara-Intra-lighting-1.jpg" width="900" height="445" loading="lazy">
+          </figure>
+        </article>
+
+        <div class="service-chevron" aria-hidden="true">
+          <svg viewBox="19 55.5 162 89" xmlns="http://www.w3.org/2000/svg"><path d="M181 63.5l-8-8-73 72-73-72-8 8 81 81 81-81z"></path></svg>
+        </div>
+
+        <article class="editorial-row reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">3. Installation &amp; construction management</h3>
+            <div class="editorial-text">
+              <p>We oversee and execute installation through a structured approach to site management, ensuring that every phase of the process is carefully coordinated and controlled. Acting as the central point of coordination, we align all stakeholders and maintain a clear link between design intent and on-site realization.</p>
+              <p>Our role includes precise sequencing of works, supervision of progress, coordination of specialized teams, and immediate resolution of on-site challenges. We actively manage interfaces between trades, ensuring that each element is installed in the correct order, under the right conditions, and to the required level of accuracy.</p>
+              <p>By maintaining continuous oversight and clear communication, we ensure consistency, efficiency, and technical precision throughout execution. The result is a streamlined installation process that delivers a coherent, high-quality outcome fully aligned with the original architectural vision.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="Private House Est — Coordinated on-site installation">
+            <img src="./assets/images/0a4ddf25a45e_Private-house-Est-2-Biba-intra-lighting_.jpg" alt="Private-house-Est-2-Biba-intra-lighting_" width="905" height="445" loading="lazy">
+          </figure>
+        </article>
+
+        <div class="service-chevron" aria-hidden="true">
+          <svg viewBox="19 55.5 162 89" xmlns="http://www.w3.org/2000/svg"><path d="M181 63.5l-8-8-73 72-73-72-8 8 81 81 81-81z"></path></svg>
+        </div>
+
+        <article class="editorial-row reverse reveal">
+          <div class="editorial-copy">
+            <h3 class="editorial-title">4. Procurement &amp; logistics coordination</h3>
+            <div class="editorial-text">
+              <p>We manage sourcing, production coordination, and delivery organization across all finishing materials and components, ensuring a seamless flow from specification to on-site installation. Our approach is structured and proactive, allowing us to maintain full control over quality, timelines, and supplier performance.</p>
+              <p>This includes careful supplier alignment, continuous lead-time monitoring, transport planning, and precise sequencing of deliveries. We coordinate closely with manufacturers and contractors to ensure that each element is produced to specification and delivered under the right conditions, at the right time.</p>
+              <p>By structuring logistics with accuracy and foresight, we eliminate delays, reduce on-site congestion, and ensure that materials arrive in the correct order for installation. The result is a smooth, well-orchestrated process that integrates seamlessly with the construction schedule and supports efficient, uninterrupted execution.</p>
+            </div>
+          </div>
+          <figure class="editorial-media" data-lightbox data-caption="House M — Integrated material &amp; lighting delivery">
+            <img src="./assets/images/1491cd6ed12b_House-M-2-Lona-Intra-lighting.jpg" alt="House-M-2-Lona-Intra-lighting.jpg" width="900" height="445" loading="lazy">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- Terms of Business -->
+    <section class="section terms-section" id="terms" aria-labelledby="terms-heading" data-terms-src="./terms-of-business.md">
+      <div class="container">
+        <div class="section-heading-wrap reveal">
+          <h2 class="section-heading" id="terms-heading">Terms of Business</h2>
+        </div>
+
+        <div class="terms-shell reveal" id="terms-shell">
+          <div class="terms-intro" id="terms-intro">
+            <div class="terms-doc-header">
+              <h3 class="terms-doc-title">TERMS AND CONDITIONS OF BUSINESS</h3>
+              <div class="terms-doc-meta">
+            <p><strong>Northstar Global Sourcing LLC</strong><br><strong>Effective date: October 2, 2026</strong></p>
+              </div>
+            </div>
+            <blockquote class="terms-notice"><p><strong>Important sample-document notice:</strong> Northstar Global Sourcing LLC and all company details in this document are fictional examples created solely to replace the Slovenian company information in the source text. The address, telephone number, email address, website, and governing-law provisions are illustrative, not verified business details. Do not publish these terms as-is or use them for a real transaction. Have them reviewed and adapted by a qualified lawyer for the actual company, countries of operation, customer types, and applicable laws.</p></blockquote>
+          </div>
+
+          <div class="terms-toolbar">
+            <div class="terms-search-wrap">
+              <label class="visually-hidden" for="terms-search">Filter clauses</label>
+              <input class="terms-search" id="terms-search" type="search" placeholder="Search clauses (e.g. warranty, payment, delivery)…" autocomplete="off">
+            </div>
+            <div class="terms-actions">
+              <span class="terms-count" id="terms-count" aria-live="polite">31 clauses</span>
+              <button class="terms-control-btn" id="terms-toggle-all" type="button" aria-expanded="false">Expand all</button>
+              <a class="terms-source-link" href="./terms-of-business.md" target="_blank" rel="noopener noreferrer">Source (.md)</a>
+            </div>
+          </div>
+
+          <div class="terms-accordion" id="terms-accordion">
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">01</span>
+                <span class="terms-clause-title">General</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>These Terms and Conditions of Business govern the activities of <strong>Northstar Global Sourcing LLC</strong>, which also operates under the trading name <strong>Northstar China Direct</strong>, and the business relationships between the company and its business customers and clients.</p>
+                <p>The website operator and service provider is:</p>
+                <p><strong>Northstar Global Sourcing LLC</strong><br>Trading name: Northstar China Direct<br>100 Market Street, Suite 300<br>Wilmington, DE 19801<br>United States of America<br>Email: <a href="mailto:legal@example.com">legal@example.com</a><br>Telephone: +1 (302) 555-0147<br>Website: <a href="https://northstarglobalsourcing.example" target="_blank" rel="noopener noreferrer">https://northstarglobalsourcing.example</a></p>
+                <p>These Terms apply to use of the website, submission of inquiries, receipt of quotations, online orders, and other forms of business cooperation with Northstar Global Sourcing LLC.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">02</span>
+                <span class="terms-clause-title">Business-to-Business Customers Only</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar China Direct is intended primarily, and where stated in an individual offer exclusively, for business-to-business (B2B) transactions.</p>
+                <p>A customer or client may include, in particular:</p>
+                <ul class="terms-list">
+                  <li>a corporation or other business entity;</li>
+                  <li>a sole proprietor or self-employed business;</li>
+                  <li>a nonprofit organization, association, or institution;</li>
+                  <li>another legal entity; or</li>
+                  <li>any other person purchasing goods or services in the course of business, trade, or professional activity.</li>
+                </ul>
+                <p>By placing an order, the customer confirms that it is acting in the course of its business or professional activity and not as a consumer.</p>
+                <p>Unless expressly stated otherwise, prices displayed on the website are generally exclusive of applicable sales taxes, VAT, customs duties, and other governmental charges.</p>
+                <p>Northstar Global Sourcing LLC reserves the right to request company details, tax identification information, or other information reasonably necessary to verify that a customer is purchasing in a business capacity before accepting an order.</p>
+                <p>If an order is submitted by a person acting as a consumer, Northstar Global Sourcing LLC reserves the right to decline the order or to require the parties to agree on applicable consumer terms before accepting it.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">03</span>
+                <span class="terms-clause-title">Scope of Business</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar China Direct provides business customers with products and services relating to direct sourcing and project procurement, including:</p>
+                <ul class="terms-list">
+                  <li>industrial and manufacturing machinery;</li>
+                  <li>CNC machines;</li>
+                  <li>woodworking machinery;</li>
+                  <li>airless spraying equipment and related equipment;</li>
+                  <li>compressors;</li>
+                  <li>forklifts and warehouse equipment;</li>
+                  <li>professional laundry equipment;</li>
+                  <li>tools and spare parts;</li>
+                  <li>materials, stone, ceramics, and quartz;</li>
+                  <li>hotel and apartment equipment;</li>
+                  <li>equipment for investment projects;</li>
+                  <li>steel structures and other equipment; and</li>
+                  <li>other goods requested by business customers.</li>
+                </ul>
+                <p>Depending on the individual transaction, Northstar China Direct's services may also include:</p>
+                <ul class="terms-list">
+                  <li>identifying manufacturers and suppliers;</li>
+                  <li>checking suppliers and quotations;</li>
+                  <li>comparing offers;</li>
+                  <li>negotiating with suppliers;</li>
+                  <li>coordinating technical requirements;</li>
+                  <li>arranging samples;</li>
+                  <li>arranging goods inspections or quality checks;</li>
+                  <li>arranging transportation;</li>
+                  <li>coordinating customs and import procedures;</li>
+                  <li>coordinating delivery; and</li>
+                  <li>other related services.</li>
+                </ul>
+                <p>The precise scope of Northstar Global Sourcing LLC's obligations will always be set out in the relevant quotation, pro forma invoice, purchase order, contract, or other written agreement.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">04</span>
+                <span class="terms-clause-title">Northstar Global Sourcing LLC&#x27;s Role in a Transaction</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Depending on the nature of a particular project, Northstar Global Sourcing LLC may act as:</p>
+                <ul class="terms-list">
+                  <li>seller of goods;</li>
+                  <li>importer;</li>
+                  <li>distributor;</li>
+                  <li>procurement organizer;</li>
+                  <li>project coordinator;</li>
+                  <li>intermediary; or</li>
+                  <li>provider of specific procurement and logistics services.</li>
+                </ul>
+                <p>The company's role will be identified in the relevant quotation or contract.</p>
+                <p>Where Northstar Global Sourcing LLC acts as the seller or importer in a particular transaction, it will perform the obligations applicable to that role under mandatory law.</p>
+                <p>Nothing in these Terms excludes obligations or liabilities that cannot lawfully be limited or excluded.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">05</span>
+                <span class="terms-clause-title">Inquiries</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>A customer's inquiry does not, by itself, constitute an order or create a contract.</p>
+                <p>The customer must provide Northstar Global Sourcing LLC with information about the requested product or project that is as complete and accurate as reasonably possible, including:</p>
+                <ul class="terms-list">
+                  <li>product or equipment type;</li>
+                  <li>model, if known;</li>
+                  <li>required technical characteristics;</li>
+                  <li>dimensions;</li>
+                  <li>quantity;</li>
+                  <li>intended use;</li>
+                  <li>required standards or certificates;</li>
+                  <li>requested delivery date;</li>
+                  <li>delivery location; and</li>
+                  <li>any other special requirements.</li>
+                </ul>
+                <p>Northstar Global Sourcing LLC is not responsible for consequences resulting from inaccurate, incomplete, or unclear information supplied by the customer.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">06</span>
+                <span class="terms-clause-title">Quotations</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>A quotation may include, among other things:</p>
+                <ul class="terms-list">
+                  <li>product description;</li>
+                  <li>model;</li>
+                  <li>quantity;</li>
+                  <li>technical specifications;</li>
+                  <li>price;</li>
+                  <li>applicable taxes;</li>
+                  <li>transportation costs;</li>
+                  <li>customs duties or other charges, where included;</li>
+                  <li>payment method and terms;</li>
+                  <li>estimated delivery time;</li>
+                  <li>applicable Incoterms;</li>
+                  <li>warranty terms;</li>
+                  <li>installation or commissioning terms; and</li>
+                  <li>other special conditions.</li>
+                </ul>
+                <p>Before accepting a quotation, the customer must review all information and, in particular:</p>
+                <ul class="terms-list">
+                  <li>model;</li>
+                  <li>dimensions;</li>
+                  <li>quantity;</li>
+                  <li>technical characteristics;</li>
+                  <li>electrical requirements;</li>
+                  <li>voltage and frequency;</li>
+                  <li>accessories;</li>
+                  <li>color or configuration;</li>
+                  <li>standards;</li>
+                  <li>certificates; and</li>
+                  <li>delivery location and conditions.</li>
+                </ul>
+                <p>By accepting a quotation, the customer confirms that the stated requirements and specifications are correct.</p>
+                <p>If the specific terms of a quotation, pro forma invoice, contract, or purchase order differ from these Terms, the specifically agreed terms will prevail for that transaction.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">07</span>
+                <span class="terms-clause-title">Product Photographs, Catalogues, and Descriptions</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Photographs, renderings, catalogues, product descriptions, and other materials on the website or in quotations are provided for illustrative and informational purposes.</p>
+                <p>For products manufactured or configured to order, minor visual or structural differences may occur, provided that they do not affect the essential technical characteristics expressly agreed for the product.</p>
+                <p>The written specifications, model, configuration, quantity, and other conditions confirmed in the relevant quotation or purchase order will determine the subject matter of the contract.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">08</span>
+                <span class="terms-clause-title">Formation of a Contract and Order Confirmation</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Submitting an online order, inquiry, or request for a quotation does not, by itself, mean that Northstar Global Sourcing LLC has accepted the order.</p>
+                <p>A contractual relationship is formed when Northstar Global Sourcing LLC:</p>
+                <ul class="terms-list">
+                  <li>confirms the order in writing;</li>
+                  <li>issues a confirmed pro forma invoice or quotation that the customer accepts; or</li>
+                  <li>enters into a contract by another method agreed in writing by the parties.</li>
+                </ul>
+                <p>For orders requiring an advance payment, Northstar Global Sourcing LLC may make commencement of the order conditional upon receipt of the agreed advance payment.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">09</span>
+                <span class="terms-clause-title">Prices</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Unless expressly stated otherwise, all prices are exclusive of applicable sales taxes, VAT, customs duties, and other governmental charges.</p>
+                <p>Taxes and duties will be charged or allocated in accordance with applicable law and the nature of the transaction.</p>
+                <p>Depending on the individual quotation, the price may or may not include:</p>
+                <ul class="terms-list">
+                  <li>the price of the goods;</li>
+                  <li>domestic transportation in the country of origin;</li>
+                  <li>international transportation;</li>
+                  <li>insurance;</li>
+                  <li>customs duties;</li>
+                  <li>freight-forwarding charges;</li>
+                  <li>customs-clearance costs;</li>
+                  <li>delivery to the customer;</li>
+                  <li>unloading;</li>
+                  <li>installation;</li>
+                  <li>commissioning;</li>
+                  <li>training; and</li>
+                  <li>other costs.</li>
+                </ul>
+                <p>The individual quotation will specify exactly what is included in the final price.</p>
+                <p>When comparing quotations, the customer must therefore consider all price components and delivery terms.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">10</span>
+                <span class="terms-clause-title">Price Changes</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Prices published on the website may change.</p>
+                <p>For an order already confirmed, the price stated in the confirmed quotation or purchase order will apply unless the parties subsequently agree otherwise in writing.</p>
+                <p>For quotations involving international transportation, currency risks, customs costs, or other variable costs, Northstar Global Sourcing LLC may specify a limited validity period.</p>
+                <p>If transportation costs, exchange rates, duties, or other elements affecting the quoted price change materially before the order is accepted, Northstar Global Sourcing LLC may issue an updated quotation.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">11</span>
+                <span class="terms-clause-title">Payment Terms</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Payment terms will be specified in the relevant quotation, pro forma invoice, or contract.</p>
+                <p>For made-to-order goods, imports, and project procurement, Northstar Global Sourcing LLC may require:</p>
+                <ul class="terms-list">
+                  <li>partial or full advance payment;</li>
+                  <li>payment in stages;</li>
+                  <li>payment of the balance before dispatch; or</li>
+                  <li>another payment arrangement agreed by the parties.</li>
+                </ul>
+                <p>Work on an order will begin after the agreed payment conditions have been satisfied.</p>
+                <p>If payment is overdue, Northstar Global Sourcing LLC may charge interest and recover collection costs to the extent permitted by applicable law.</p>
+                <p>Northstar Global Sourcing LLC may temporarily suspend further deliveries or services until overdue amounts have been paid.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">12</span>
+                <span class="terms-clause-title">Custom Orders and Order Cancellation</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>For products that are:</p>
+                <ul class="terms-list">
+                  <li>made to measure;</li>
+                  <li>manufactured to the customer's technical requirements;</li>
+                  <li>specially configured;</li>
+                  <li>specially ordered from a manufacturer; or</li>
+                  <li>procured specifically for an individual customer,</li>
+                </ul>
+                <p>cancellation after order confirmation is not automatically available.</p>
+                <p>If the customer requests cancellation or modification after performance has begun, Northstar Global Sourcing LLC will check whether cancellation or modification is possible with the manufacturer, supplier, and other service providers involved.</p>
+                <p>The customer must reimburse costs already incurred and any reasonable costs that the manufacturer, supplier, carrier, or other service provider is entitled to charge as a result of the customer's cancellation.</p>
+                <p>Any refund of an advance payment will therefore depend on obligations and costs actually incurred and on any specific agreement between the parties.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">13</span>
+                <span class="terms-clause-title">Delivery Times</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Delivery times stated in quotations are estimates unless the parties expressly agree in writing that a delivery date is fixed or guaranteed.</p>
+                <p>For international procurement, delivery times may also depend on:</p>
+                <ul class="terms-list">
+                  <li>production schedules;</li>
+                  <li>material availability;</li>
+                  <li>holidays and factory closures;</li>
+                  <li>domestic transportation;</li>
+                  <li>sea, rail, road, or air transportation;</li>
+                  <li>availability of shipping capacity;</li>
+                  <li>customs procedures;</li>
+                  <li>inspections by competent authorities;</li>
+                  <li>weather conditions;</li>
+                  <li>port conditions; and</li>
+                  <li>other circumstances beyond Northstar Global Sourcing LLC's reasonable control.</li>
+                </ul>
+                <p>Northstar Global Sourcing LLC will notify the customer of significant delays once they become known.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">14</span>
+                <span class="terms-clause-title">Transportation and Incoterms</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>The method of transportation and allocation of related costs will be specified in the relevant quotation.</p>
+                <p>If an Incoterm is used, the version of the Incoterms rules stated in the quotation or contract will apply.</p>
+                <p>The agreed Incoterm may determine, among other things:</p>
+                <ul class="terms-list">
+                  <li>the place of delivery;</li>
+                  <li>allocation of transportation costs;</li>
+                  <li>the point at which risk transfers; and</li>
+                  <li>the respective obligations of the seller and buyer.</li>
+                </ul>
+                <p>If no specific Incoterm is agreed, delivery conditions will be set out in the quotation or contract.</p>
+                <p>The customer must review the agreed delivery method and conditions before accepting the quotation.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">15</span>
+                <span class="terms-clause-title">Customs, Taxes, and Other Duties</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>The scope of any customs-clearance and import-related services will be specified in the relevant quotation.</p>
+                <p>Customs duties, taxes, and other governmental charges will be assessed in accordance with applicable law and the tariff classification of the goods.</p>
+                <p>Unless included in the quotation, such charges are the customer's responsibility.</p>
+                <p>Any estimate of customs duties or other charges is provided for information only and is not a guarantee of the final amount. The competent customs authority makes the final determination of tariff classification and applicable duties.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">16</span>
+                <span class="terms-clause-title">Technical Documentation, Certificates, and Product Compliance</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Depending on the nature and intended use of a product, various documents may be required, including:</p>
+                <ul class="terms-list">
+                  <li>an EU Declaration of Conformity;</li>
+                  <li>CE marking;</li>
+                  <li>technical documentation;</li>
+                  <li>operating instructions;</li>
+                  <li>safety data sheets;</li>
+                  <li>test reports;</li>
+                  <li>certificates; and</li>
+                  <li>other supporting documents.</li>
+                </ul>
+                <p>The documentation included with a particular delivery must be specified or confirmed in the relevant quotation or technical specification.</p>
+                <p>If the customer requires a specific certificate, standard, test report, or other evidence, the customer must communicate that requirement before confirming the order.</p>
+                <p>Northstar Global Sourcing LLC does not warrant that a particular document or certificate exists or is suitable for a particular purpose unless this has been checked and confirmed in writing.</p>
+                <p>Where Northstar Global Sourcing LLC acts as an importer, distributor, or other economic operator subject to legal product-compliance obligations, it will perform the obligations imposed on it by applicable mandatory laws.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">17</span>
+                <span class="terms-clause-title">Customer&#x27;s Responsibility for Intended Use</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Before placing an order, the customer is responsible for clearly informing Northstar Global Sourcing LLC of any special intended use of the product where that use is relevant to the selection of:</p>
+                <ul class="terms-list">
+                  <li>model;</li>
+                  <li>technical characteristics;</li>
+                  <li>materials;</li>
+                  <li>capacity or performance;</li>
+                  <li>certificates;</li>
+                  <li>safety requirements; or</li>
+                  <li>other configuration details.</li>
+                </ul>
+                <p>If the customer does not disclose a special intended use, Northstar Global Sourcing LLC cannot assume responsibility for requirements that it did not know and could not reasonably have anticipated when the contract was formed.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">18</span>
+                <span class="terms-clause-title">Receipt and Inspection of Goods</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Upon receipt, the customer must check:</p>
+                <ul class="terms-list">
+                  <li>the number of packages;</li>
+                  <li>visible damage to packaging;</li>
+                  <li>apparent transportation damage; and</li>
+                  <li>whether the delivered quantity generally corresponds with the accompanying documents.</li>
+                </ul>
+                <p>The customer must record visible damage or missing packages on the carrier's or delivery receipt and notify Northstar Global Sourcing LLC without undue delay.</p>
+                <p>Where possible, the customer should document the damage with photographs of the packaging and product before the packaging is removed or discarded.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">19</span>
+                <span class="terms-clause-title">Defects and Claims by Business Customers</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>As the transactions covered by these Terms are business transactions, the customer must inspect the goods, or arrange for their inspection, as soon as reasonably possible in the ordinary course of business.</p>
+                <p>The customer must notify Northstar Global Sourcing LLC of any apparent defect promptly after inspection.</p>
+                <p>The customer must notify Northstar Global Sourcing LLC of any latent defect promptly after discovering it, subject to the applicable rules governing commercial sales and the parties' contract.</p>
+                <p>The notice must:</p>
+                <ul class="terms-list">
+                  <li>describe the defect in detail;</li>
+                  <li>state the invoice or order number;</li>
+                  <li>identify the product and serial number, if available;</li>
+                  <li>include photographs or videos where appropriate;</li>
+                  <li>allow the product to be inspected; and</li>
+                  <li>provide any other information reasonably needed to determine the cause of the defect.</li>
+                </ul>
+                <p>Until the claim is resolved, the customer must store and handle the product in a way that prevents further damage.</p>
+                <p>The customer's rights in respect of defects will be determined by the particular contractual relationship, applicable law, and any separately agreed terms.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">20</span>
+                <span class="terms-clause-title">Warranty</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>A warranty applies only where it is expressly provided for the particular product.</p>
+                <p>The warranty period and conditions may be specified in:</p>
+                <ul class="terms-list">
+                  <li>the quotation;</li>
+                  <li>a warranty certificate;</li>
+                  <li>the manufacturer's instructions;</li>
+                  <li>the contract; or</li>
+                  <li>another document supplied with the product.</li>
+                </ul>
+                <p>Unless the applicable warranty expressly provides otherwise, it generally does not cover defects or damage resulting from:</p>
+                <ul class="terms-list">
+                  <li>improper use;</li>
+                  <li>use contrary to the instructions;</li>
+                  <li>improper installation, where installation was not performed or arranged by Northstar Global Sourcing LLC;</li>
+                  <li>an unsuitable electrical connection;</li>
+                  <li>inadequate maintenance;</li>
+                  <li>use of unsuitable consumables;</li>
+                  <li>mechanical damage;</li>
+                  <li>modifications made without consent;</li>
+                  <li>ordinary wear and tear; or</li>
+                  <li>other causes not attributable to a defect in the product.</li>
+                </ul>
+                <p>Mandatory applicable law will prevail wherever it provides otherwise.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">21</span>
+                <span class="terms-clause-title">Spare Parts and Service</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>The availability of spare parts, servicing, and technical support depends on the particular product and manufacturer.</p>
+                <p>Northstar Global Sourcing LLC may assist with:</p>
+                <ul class="terms-list">
+                  <li>identifying spare parts;</li>
+                  <li>communicating with the manufacturer;</li>
+                  <li>ordering spare parts;</li>
+                  <li>arranging service; and</li>
+                  <li>technical communication.</li>
+                </ul>
+                <p>If a particular level of service support or spare-parts availability is an essential condition of the purchase, it must be expressly agreed before the order is confirmed.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">22</span>
+                <span class="terms-clause-title">Installation and Commissioning</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Installation, connection, setup, commissioning, and training are not automatically included in the product price.</p>
+                <p>They are included only if expressly stated in the quotation.</p>
+                <p>The customer must provide suitable conditions for installation and use, including, where required:</p>
+                <ul class="terms-list">
+                  <li>adequate space;</li>
+                  <li>suitable electrical connections;</li>
+                  <li>sufficient floor load capacity;</li>
+                  <li>necessary supply and drainage connections;</li>
+                  <li>compressed air;</li>
+                  <li>water;</li>
+                  <li>ventilation;</li>
+                  <li>foundations; and</li>
+                  <li>other technical requirements for the particular product.</li>
+                </ul>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">23</span>
+                <span class="terms-clause-title">Limitation of Liability</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar Global Sourcing LLC is responsible for its contractual obligations in accordance with applicable law and the relevant agreement.</p>
+                <p>To the extent permitted by applicable law, Northstar Global Sourcing LLC is not responsible for business losses caused by circumstances beyond its reasonable control, including:</p>
+                <ul class="terms-list">
+                  <li>manufacturer delays;</li>
+                  <li>international transportation delays;</li>
+                  <li>customs procedures;</li>
+                  <li>actions of governmental authorities;</li>
+                  <li>port closures;</li>
+                  <li>force majeure events;</li>
+                  <li>incorrect information supplied by the customer;</li>
+                  <li>improper use of a product;</li>
+                  <li>actions or omissions of third parties; and</li>
+                  <li>use of a product contrary to its instructions.</li>
+                </ul>
+                <p>To the extent permitted by applicable law, Northstar Global Sourcing LLC is not liable for lost profits or other indirect or consequential business losses.</p>
+                <p>Nothing in these Terms excludes or limits liability to the extent that such exclusion or limitation is prohibited by applicable law.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">24</span>
+                <span class="terms-clause-title">Force Majeure</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Neither party will be liable for delay or failure to perform an obligation to the extent that the delay or failure results from an event that could not reasonably have been foreseen, prevented, or overcome when the contract was entered into.</p>
+                <p>Such events may include:</p>
+                <ul class="terms-list">
+                  <li>natural disasters;</li>
+                  <li>war or armed conflict;</li>
+                  <li>epidemics or pandemics;</li>
+                  <li>strikes;</li>
+                  <li>fires;</li>
+                  <li>restrictions on international transportation;</li>
+                  <li>port closures;</li>
+                  <li>governmental measures;</li>
+                  <li>sanctions;</li>
+                  <li>extraordinary disruptions to supply chains; and</li>
+                  <li>other comparable events.</li>
+                </ul>
+                <p>The party relying on force majeure must notify the other party within a reasonable time.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">25</span>
+                <span class="terms-clause-title">Intellectual Property</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>The website's content, photographs, text, documents, graphic designs, logos, catalogues, and other materials belonging to Northstar China Direct may be protected by copyright and other intellectual property rights.</p>
+                <p>They may not be copied, published, reproduced, or used for commercial purposes without the prior written permission of Northstar Global Sourcing LLC, except where permitted by applicable law.</p>
+                <p>Manufacturers' technical documentation remains subject to the intellectual property rights of its respective owners.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">26</span>
+                <span class="terms-clause-title">Confidential Business Information</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Information concerning:</p>
+                <ul class="terms-list">
+                  <li>suppliers;</li>
+                  <li>manufacturers;</li>
+                  <li>sourcing channels;</li>
+                  <li>prices;</li>
+                  <li>negotiations;</li>
+                  <li>contact persons;</li>
+                  <li>procurement structures;</li>
+                  <li>technical solutions; and</li>
+                  <li>other non-public business information,</li>
+                </ul>
+                <p>that Northstar Global Sourcing LLC provides in connection with a particular project may constitute confidential business information.</p>
+                <p>Without Northstar Global Sourcing LLC's consent, the customer may not use such information to circumvent Northstar Global Sourcing LLC in breach of a specific contractual agreement between the parties.</p>
+                <p>If the parties have entered into a separate confidentiality, non-disclosure, or non-circumvention agreement for a particular project, that agreement will prevail over these Terms to the extent of any conflict.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">27</span>
+                <span class="terms-clause-title">Personal Data</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar Global Sourcing LLC processes personal data in accordance with applicable data-protection laws and its Privacy Policy, published on its website at <a href="https://northstarglobalsourcing.example" target="_blank" rel="noopener noreferrer">https://northstarglobalsourcing.example</a>.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">28</span>
+                <span class="terms-clause-title">Communications</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Business communications may take place through:</p>
+                <ul class="terms-list">
+                  <li>email;</li>
+                  <li>website forms;</li>
+                  <li>a customer portal;</li>
+                  <li>documents and quotations; and</li>
+                  <li>other communication channels agreed by the parties.</li>
+                </ul>
+                <p>The customer must promptly notify Northstar Global Sourcing LLC of any changes to its contact details.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">29</span>
+                <span class="terms-clause-title">Governing Law</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p><strong>Sample clause for the fictional company:</strong> The business relationships between Northstar Global Sourcing LLC and the customer will be governed by the laws of the State of Delaware, United States of America, without regard to its conflict-of-law rules, unless the parties expressly agree otherwise in the relevant contract.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">30</span>
+                <span class="terms-clause-title">Dispute Resolution</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar Global Sourcing LLC and the customer will endeavor to resolve any dispute amicably in the first instance.</p>
+                <p>If an amicable resolution cannot be reached, the state and federal courts located in the State of Delaware will have jurisdiction, unless mandatory applicable law or a separate written agreement provides otherwise.</p>
+              </div>
+            </details>
+            <details class="terms-clause">
+              <summary class="terms-clause-summary">
+                <span class="terms-clause-num">31</span>
+                <span class="terms-clause-title">Amendments to These Terms</span>
+                <span class="terms-clause-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="terms-clause-body">
+                <p>Northstar Global Sourcing LLC may amend these Terms for reasons including:</p>
+                <ul class="terms-list">
+                  <li>changes in applicable law;</li>
+                  <li>changes to its business operations;</li>
+                  <li>introduction of new services;</li>
+                  <li>changes to its online store; and</li>
+                  <li>other legitimate business reasons.</li>
+                </ul>
+                <p>For a particular order, the version of the Terms in effect when the contractual relationship was formed will apply, unless the parties agree otherwise in writing.</p>
+                <p>The current version of these Terms will be published on the website at <a href="https://northstarglobalsourcing.example" target="_blank" rel="noopener noreferrer">https://northstarglobalsourcing.example</a>.</p>
+              </div>
+            </details>
+          </div>
+
+          <p class="terms-empty" id="terms-empty" hidden>No clauses match your search.</p>
+
+          <div class="terms-footer" id="terms-footer">
+            <p><strong>Northstar Global Sourcing LLC</strong><br><strong>Northstar China Direct</strong><br>100 Market Street, Suite 300<br>Wilmington, DE 19801<br>United States of America</p>
+            <p>Email: <a href="mailto:legal@example.com">legal@example.com</a><br>Telephone: +1 (302) 555-0147<br>Website: <a href="https://northstarglobalsourcing.example" target="_blank" rel="noopener noreferrer">https://northstarglobalsourcing.example</a></p>
+            <p><strong>Effective date: October 2, 2026</strong></p>
+            <hr class="terms-rule">
+            <p><em>End of sample Terms and Conditions.</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-heading-wrap reveal">
+          <h2 class="section-heading" id="contact-heading">Contact Us</h2>
+        </div>
+
+        <div class="contact-layout reveal">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-field">
+              <label for="firstName">First Name <span class="required-mark">*</span></label>
+              <input id="firstName" name="firstName" type="text" required autocomplete="given-name">
+            </div>
+
+            <div class="form-field">
+              <label for="lastName">Last Name <span class="required-mark">*</span></label>
+              <input id="lastName" name="lastName" type="text" required autocomplete="family-name">
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email <span class="required-mark">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text">
+            </div>
+
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="submit-btn" type="submit">Submit</button>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="founders-panel" aria-label="Founder contact information">
+            <div class="founders-grid">
+              <article class="founder-card">
+                <div class="founder-photo-wrap">
+                  <img class="founder-photo" src="./assets/images/igor-gregorcic.png" alt="Igor Gregorčič, Founder" width="179" height="180" loading="lazy">
+                </div>
+                <div class="founder-info">
+                  <div>
+                    <h3 class="founder-name">Igor Gregorčič</h3>
+                    <p class="founder-title">M.Arch. | Founder</p>
+                  </div>
+                  <div class="founder-contact">
+                    <a href="mailto:igor@asce.si">igor@asce.si</a>
+                    <a href="tel:+38641698478">+386 41 698 478</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 by GlamourX</p>
+  </footer>
+
+  <!-- Lightbox dialog -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Previous image">&lsaquo;</button>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Next image">&rsaquo;</button>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 </html>

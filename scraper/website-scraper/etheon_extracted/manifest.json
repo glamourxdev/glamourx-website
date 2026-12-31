@@ -1,0 +1,919 @@
+{
+  "https://static.parastorage.com/services/form-app/1.3460.0/client-viewer/form-app-text-area.chunk.min.js": {
+    "file": "etheon_extracted/js/2acb5a33d6ba_form-app-text-area.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 11095,
+    "status": 200
+  },
+  "https://static.parastorage.com/fonts/v2/74290729-59ae-4129-87d0-2eec3974dce1/v1/avenir-lt-w01_85-heavy1475544.woff2": {
+    "file": "etheon_extracted/fonts/5b2e517c9684_avenir-lt-w01_85-heavy1475544.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 17176,
+    "status": 200
+  },
+  "https://static.parastorage.com/fonts/v2/8eac109b-0fa9-42bf-a305-43e471e23779/v1/helvetica-w01-light.woff2": {
+    "file": "etheon_extracted/fonts/7972bb30901c_helvetica-w01-light.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 17348,
+    "status": 200
+  },
+  "https://static.parastorage.com/fonts/v2/af36905f-3c92-4ef9-b0c1-f91432f16ac1/v1/avenir-lt-w01_35-light1475496.woff2": {
+    "file": "etheon_extracted/fonts/5582a9e94d60_avenir-lt-w01_35-light1475496.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 17216,
+    "status": 200
+  },
+  "https://static.parastorage.com/fonts/v2/e2f0c595-349c-4a78-b47e-8ec2546881ac/v1/benzin.latin.woff2": {
+    "file": "etheon_extracted/fonts/0b5d34820b25_benzin.latin.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 18108,
+    "status": 200
+  },
+  "https://static.parastorage.com/unpkg/react@18.3.1/umd/react.production.min.js": {
+    "file": "etheon_extracted/js/0d3a43bab476_react.production.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 10751,
+    "status": 200
+  },
+  "https://static.parastorage.com/fonts/v2/3803126a-7f49-48d7-97a1-bd25afd92eca/v1/benzin.latin.woff2": {
+    "file": "etheon_extracted/fonts/c035451b2d56_benzin.latin.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 17316,
+    "status": 200
+  },
+  "https://static.parastorage.com/unpkg/lodash@4.18.1/lodash.min.js": {
+    "file": "etheon_extracted/js/1a3de792c745_lodash.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 73234,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/main.renderer.b325a058.bundle.min.js": {
+    "file": "etheon_extracted/js/3807737b78b2_main.renderer.b325a058.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 150,
+    "status": 200
+  },
+  "https://static.parastorage.com/unpkg/react-dom@18.3.1/umd/react-dom.production.min.js": {
+    "file": "etheon_extracted/js/ee3bc6c53593_react-dom.production.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 131835,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-commons.93836449.bundle.min.js": {
+    "file": "etheon_extracted/js/69633345a23b_thunderbolt-commons.93836449.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 112898,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/tag-manager-client/1.1085.0/siteTags.bundle.min.js": {
+    "file": "etheon_extracted/js/07bfbcf67cf9_siteTags.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 9521,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/main.55fdf81f.bundle.min.js": {
+    "file": "etheon_extracted/js/71f0624258ad_main.55fdf81f.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 235854,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_3fcd4cdac9e34b06b0b0dd22b6599175~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_3fcd4cdac9e34b06b0b0dd22b6599175~mv2.png": {
+    "file": "etheon_extracted/images/3990c0a970ca_259175_3fcd4cdac9e34b06b0b0dd22b6599175~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 2901,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_4b2da26cbf794cb2ac6267e698720624~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_4b2da26cbf794cb2ac6267e698720624~mv2.png": {
+    "file": "etheon_extracted/images/ca03831eecd6_259175_4b2da26cbf794cb2ac6267e698720624~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 1884,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_2c8741943a954c529f90e37e93c0467f~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_2c8741943a954c529f90e37e93c0467f~mv2.png": {
+    "file": "etheon_extracted/images/613559ef3436_259175_2c8741943a954c529f90e37e93c0467f~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 4351,
+    "status": 200
+  },
+  "https://static.wixstatic.com/ufonts/43795b_cd57c0ab3ede43a18115b8e6d00c4b7d/woff2/file.woff2": {
+    "file": "etheon_extracted/fonts/e195d3d15a49_file.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 71388,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/thunderbolt-components-registry.629e4873.chunk.min.js": {
+    "file": "etheon_extracted/js/a5a9600f7221_thunderbolt-components-registry.629e4873.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 23454,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_2.a76f86b3.chunk.min.js": {
+    "file": "etheon_extracted/js/0ba604e5a186_group_2.a76f86b3.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 41901,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/domSelectors.176a2465.chunk.min.js": {
+    "file": "etheon_extracted/js/08d671c81025_domSelectors.176a2465.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1479,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/businessLogger.2237866a.chunk.min.js": {
+    "file": "etheon_extracted/js/d7ea2944edcd_businessLogger.2237866a.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 543,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/assetsLoader.2ad9fbf5.chunk.min.js": {
+    "file": "etheon_extracted/js/ada75aaab645_assetsLoader.2ad9fbf5.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 5307,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_7.18a96a57.chunk.min.js": {
+    "file": "etheon_extracted/js/3fd0bfaf1eee_group_7.18a96a57.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 17290,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/consentPolicy.d69bc24b.chunk.min.js": {
+    "file": "etheon_extracted/js/8b638f3aa4ad_consentPolicy.d69bc24b.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 540,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/renderer.bc34ecb9.chunk.min.js": {
+    "file": "etheon_extracted/js/099373d34d05_renderer.bc34ecb9.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 13276,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/ooi.aff46ac5.chunk.min.js": {
+    "file": "etheon_extracted/js/c438031ea1e6_ooi.aff46ac5.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 290,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_3.a88d4637.chunk.min.js": {
+    "file": "etheon_extracted/js/3a54172c2a9a_group_3.a88d4637.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 77358,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/router.7abbb03b.chunk.min.js": {
+    "file": "etheon_extracted/js/e17c39bf026e_router.7abbb03b.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2149,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/usedPlatformApis.2fac58dc.chunk.min.js": {
+    "file": "etheon_extracted/js/b95aa194bb30_usedPlatformApis.2fac58dc.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 691,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/warmupData.8df801a8.chunk.min.js": {
+    "file": "etheon_extracted/js/4acb28b51f2b_warmupData.8df801a8.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 378,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/componentsLoader.16ced964.chunk.min.js": {
+    "file": "etheon_extracted/js/c8427aa8a866_componentsLoader.16ced964.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1562,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/accessibilityBrowserZoom.df93b85e.chunk.min.js": {
+    "file": "etheon_extracted/js/a66b03d8490c_accessibilityBrowserZoom.df93b85e.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 8011,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_170c97cd9c9740c780672a8e1f174e1a~mv2.jpg/v1/fill/w_905,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/San-secondo-4-pipes-intra-lighting.jpg": {
+    "file": "etheon_extracted/images/305c32730a43_San-secondo-4-pipes-intra-lighting.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 42212,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/appMonitoring.461b9ca9.chunk.min.js": {
+    "file": "etheon_extracted/js/1b251ccd8082_appMonitoring.461b9ca9.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 22090,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_4.798e910c.chunk.min.js": {
+    "file": "etheon_extracted/js/67e36ff49928_group_4.798e910c.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 38531,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_5.372bdf22.chunk.min.js": {
+    "file": "etheon_extracted/js/93f75c2b0659_group_5.372bdf22.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 38355,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_4b87d26844444022ae459f0a09086fd0~mv2.png/v1/fill/w_141,h_141,q_75,enc_avif,quality_auto/259175_4b87d26844444022ae459f0a09086fd0~mv2.png": {
+    "file": "etheon_extracted/images/e4aacac45d75_259175_4b87d26844444022ae459f0a09086fd0~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 2461,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/clientSdk.f155b667.chunk.min.js": {
+    "file": "etheon_extracted/js/9a6e53bea8ef_clientSdk.f155b667.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1132,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/contentReflow.3a7544b6.chunk.min.js": {
+    "file": "etheon_extracted/js/cf37938e54e3_contentReflow.3a7544b6.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1830,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/externalServices.a9aa058b.chunk.min.js": {
+    "file": "etheon_extracted/js/10e9b62a6090_externalServices.a9aa058b.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2642,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/cyclicTabbing.066502e5.chunk.min.js": {
+    "file": "etheon_extracted/js/9ab97cb0de26_cyclicTabbing.066502e5.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 767,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/tslib.inline.230ef0a1.chunk.min.js": {
+    "file": "etheon_extracted/js/83ea43f3af85_tslib.inline.230ef0a1.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 5397,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/mpaNavigation.d6c8ba2a.chunk.min.js": {
+    "file": "etheon_extracted/js/f5e8a30672a2_mpaNavigation.d6c8ba2a.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2629,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/domStore.1e7e6f16.chunk.min.js": {
+    "file": "etheon_extracted/js/c1f7a2fabbee_domStore.1e7e6f16.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 28968,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_2ab244d3da134289bf50316d4730a61a~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_2ab244d3da134289bf50316d4730a61a~mv2.png": {
+    "file": "etheon_extracted/images/fe77451bd167_259175_2ab244d3da134289bf50316d4730a61a~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 1280,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_bda868aabb3047f5b3d74ebf90a54a1d~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_bda868aabb3047f5b3d74ebf90a54a1d~mv2.png": {
+    "file": "etheon_extracted/images/a162b87a402d_259175_bda868aabb3047f5b3d74ebf90a54a1d~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 1574,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/speculationRules.3f801fab.chunk.min.js": {
+    "file": "etheon_extracted/js/7de47ffac009_speculationRules.3f801fab.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2332,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_cda6dd6b7e3d424989bdeef9784f68dc~mv2.png/v1/fill/w_141,h_141,q_75,enc_avif,quality_auto/259175_cda6dd6b7e3d424989bdeef9784f68dc~mv2.png": {
+    "file": "etheon_extracted/images/3ce54d6af7a1_259175_cda6dd6b7e3d424989bdeef9784f68dc~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 3951,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_0f3f137835de41838113143a11f0b10e~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_0f3f137835de41838113143a11f0b10e~mv2.png": {
+    "file": "etheon_extracted/images/836d753141de_259175_0f3f137835de41838113143a11f0b10e~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 2928,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_41dc1f172ef64b2abe3dda7941310ba2~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_41dc1f172ef64b2abe3dda7941310ba2~mv2.png": {
+    "file": "etheon_extracted/images/50163beebee1_259175_41dc1f172ef64b2abe3dda7941310ba2~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 1819,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/siteMembersWixCodeSdk.166a1534.chunk.min.js": {
+    "file": "etheon_extracted/js/5d538f681483_siteMembersWixCodeSdk.166a1534.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 33680,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/environmentWixCodeSdk.566c4d0f.chunk.min.js": {
+    "file": "etheon_extracted/js/d798b9ce9d42_environmentWixCodeSdk.566c4d0f.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 503,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/panorama.dfcdedaa.chunk.min.js": {
+    "file": "etheon_extracted/js/27330e6206aa_panorama.dfcdedaa.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 797,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/environment.10a98c26.chunk.min.js": {
+    "file": "etheon_extracted/js/68b4fc38dbc2_environment.10a98c26.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 536,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/siteScrollBlocker.8b7fe38d.chunk.min.js": {
+    "file": "etheon_extracted/js/00173bafa392_siteScrollBlocker.8b7fe38d.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 480,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_9.03a97c3e.chunk.min.js": {
+    "file": "etheon_extracted/js/4e243f6d7cbe_group_9.03a97c3e.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 65108,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/siteMembers.e47bf3c5.chunk.min.js": {
+    "file": "etheon_extracted/js/e84d330f4dcc_siteMembers.e47bf3c5.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 72581,
+    "status": 200
+  },
+  "https://static.wixstatic.com/ufonts/2fda9f_c24e3b4e428f410ca5433fa2f5cb7804/woff2/file.woff2": {
+    "file": "etheon_extracted/fonts/67c858482f6e_file.woff2",
+    "type": "font",
+    "content_type": "font/woff2",
+    "size": 29152,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/ssrCache.f7fb72e6.chunk.min.js": {
+    "file": "etheon_extracted/js/a9cd1c37efd6_ssrCache.f7fb72e6.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1970,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_22.f1303be1.chunk.min.js": {
+    "file": "etheon_extracted/js/5c4176a0ea09_group_22.f1303be1.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2542,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_6.ca8acc81.chunk.min.js": {
+    "file": "etheon_extracted/js/6b42684a6f26_group_6.ca8acc81.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 255668,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/platform.2437a75e.chunk.min.js": {
+    "file": "etheon_extracted/js/2eca996fb9f5_platform.2437a75e.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 7513,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_5b878100ffc14361b3b86766088648e6~mv2.jpg/v1/fill/w_905,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/San-secondo-5-pipes-camay-intra-lighting.jpg": {
+    "file": "etheon_extracted/images/3d90b8012c18_San-secondo-5-pipes-camay-intra-lighting.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 42470,
+    "status": 200
+  },
+  "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22b2e8b4cb-1799-4b3c-bace-d55b503f7334%22%3A%2246%22%7D&beckyExperiments=.DatePickerPortal%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.splitSlotSelectors%2C.takeTranslationsFromManifest%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useWowImageInFastGallery%2C.vsm_interactions_v1%2C.vsm_interactions_v2%2CbuilderComponentsPageScoping%2CdisableViewerTranslationsService%2CglobalCssStudio2%2CmenuDropdownHugContent%2CmpaViewTransitionsCssFeature%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5727.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.etheongroup.ch&fileId=152d8f47.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=sl-si&metaSiteId=3b8251e0-b3dd-4442-b194-cea7712a116c&module=thunderbolt-features&originalLanguage=en&pageId=259175_504cb200dd0c83bea5ee10f596fd9b22_152.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=0c41f29a-0c56-4ec7-9e4c-067b1da68856&siteRevision=153&staticHTMLComponentUrl=https%3A%2F%2Fwww-etheongroup-ch.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop": {
+    "file": "etheon_extracted/data/f16a85296e07_resource.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 151151,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_eb47ac758cf1452aa9f99f870ed37d27~mv2.jpg/v1/fill/w_900,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Brown-Residence-2-Kalis-Intra-lighting.jpg": {
+    "file": "etheon_extracted/images/2745213a65a5_Brown-Residence-2-Kalis-Intra-lighting.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 31894,
+    "status": 200
+  },
+  "https://browser.sentry-cdn.com/7.120.3/modulemetadata.es5.min.js": {
+    "file": "etheon_extracted/js/da9055dc05b0_modulemetadata.es5.min.js",
+    "type": "script",
+    "content_type": "application/javascript; charset=utf-8",
+    "size": 3323,
+    "status": 200
+  },
+  "https://www.etheongroup.ch/_partials/wix-thunderbolt/dist/clientWorker.0898db18.bundle.min.js": {
+    "file": "etheon_extracted/js/ae185b00631b_clientWorker.0898db18.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 671807,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_bf141f428ed54ab7a3d65f52e4724db7~mv2.jpg/v1/fill/w_900,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/House-M-2-Lona-Intra-lighting.jpg": {
+    "file": "etheon_extracted/images/1491cd6ed12b_House-M-2-Lona-Intra-lighting.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 39239,
+    "status": 200
+  },
+  "https://www.etheongroup.ch/_api/v1/access-tokens": {
+    "file": "etheon_extracted/data/13f36a2822ac_resource.json",
+    "type": "fetch",
+    "content_type": "application/json; charset=utf-8",
+    "size": 65191,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_f3b1ea8e6b56404383d72b7862b72bbf~mv2.jpg/v1/fill/w_905,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Private-house-Est-2-Biba-intra-lighting_.jpg": {
+    "file": "etheon_extracted/images/0a4ddf25a45e_Private-house-Est-2-Biba-intra-lighting_.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 39469,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_0298ce41126c4aef909ccc5f8a1bb3b0~mv2.jpg/v1/fill/w_900,h_445,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Eyen-Villa-Mara-Intra-lighting-1.jpg": {
+    "file": "etheon_extracted/images/5a936080fce5_Eyen-Villa-Mara-Intra-lighting-1.jpg",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 47138,
+    "status": 200
+  },
+  "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22b2e8b4cb-1799-4b3c-bace-d55b503f7334%22%3A%2246%22%7D&beckyExperiments=.DatePickerPortal%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.fiveGridLineStudioSkins%2C.fixDocumentLinkInPremiumPreview%2C.fixFirefoxLinkBarIntrinsicSizing%2C.imageEncodingAVIF%2C.interactionsUseReactionEffectId%2C.splitSlotSelectors%2C.takeTranslationsFromManifest%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useWowImageInFastGallery%2C.vsm_interactions_v1%2C.vsm_interactions_v2%2CbuilderComponentsPageScoping%2CdisableViewerTranslationsService%2CglobalCssStudio2%2CmenuDropdownHugContent%2CmpaViewTransitionsCssFeature%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5727.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.etheongroup.ch&fileId=152d8f47.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&locale=sl-si&metaSiteId=3b8251e0-b3dd-4442-b194-cea7712a116c&module=thunderbolt-features&originalLanguage=en&pageId=259175_ab6ec5836819268dbef5bdc2f6c248d1_153.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=0c41f29a-0c56-4ec7-9e4c-067b1da68856&siteRevision=153&staticHTMLComponentUrl=https%3A%2F%2Fwww-etheongroup-ch.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop": {
+    "file": "etheon_extracted/data/eaa06f198079_resource.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 195295,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_0.b64c08ac.chunk.min.js": {
+    "file": "etheon_extracted/js/6e82faeb8a93_group_0.b64c08ac.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1194,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/reporter-api.32c0087d.chunk.min.js": {
+    "file": "etheon_extracted/js/f5a53222c013_reporter-api.32c0087d.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 41055,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/accessibility.b95b6406.chunk.min.js": {
+    "file": "etheon_extracted/js/8d798285feda_accessibility.b95b6406.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1109,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_14.a7e0cdf0.chunk.min.js": {
+    "file": "etheon_extracted/js/2f3c6badad95_group_14.a7e0cdf0.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 3463,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/animations.f423f7be.chunk.min.js": {
+    "file": "etheon_extracted/js/3be18c0b9067_animations.f423f7be.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 15632,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/pageAnchors.8dcf7ab0.chunk.min.js": {
+    "file": "etheon_extracted/js/3bb8931b8c70_pageAnchors.8dcf7ab0.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 462,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_24.6047d53a.chunk.min.js": {
+    "file": "etheon_extracted/js/92f2d4e1b44b_group_24.6047d53a.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 3817,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/platformPubsub.d41c28b7.chunk.min.js": {
+    "file": "etheon_extracted/js/65ec23ddbcd0_platformPubsub.d41c28b7.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2023,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/protectedPages.1d6c175c.chunk.min.js": {
+    "file": "etheon_extracted/js/6f6e701d8e4a_protectedPages.1d6c175c.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 5309,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/animationsWixCodeSdk.9f05a568.chunk.min.js": {
+    "file": "etheon_extracted/js/59cc378c8cc1_animationsWixCodeSdk.9f05a568.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1007,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/navigation.fd6a4352.chunk.min.js": {
+    "file": "etheon_extracted/js/f7f8fdb89353_navigation.fd6a4352.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1386,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_28.517aa7aa.chunk.min.js": {
+    "file": "etheon_extracted/js/376863dbd0d4_group_28.517aa7aa.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 676,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/svgLoader.5c3e2cd6.chunk.min.js": {
+    "file": "etheon_extracted/js/52d589ef5f03_svgLoader.5c3e2cd6.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 30245,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_f3a26003b6b6492a996ca0d1c7fc7512~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_f3a26003b6b6492a996ca0d1c7fc7512~mv2.png": {
+    "file": "etheon_extracted/images/26144f12a9bf_259175_f3a26003b6b6492a996ca0d1c7fc7512~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 1445,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/scrollToAnchor.1eeb7ba7.chunk.min.js": {
+    "file": "etheon_extracted/js/3b99679d205c_scrollToAnchor.1eeb7ba7.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1228,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_30.1aa9d6df.chunk.min.js": {
+    "file": "etheon_extracted/js/836cca7eaedd_group_30.1aa9d6df.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 12245,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/motion.bdfae611.chunk.min.js": {
+    "file": "etheon_extracted/js/6894a412f12b_motion.bdfae611.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 135898,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/windowScroll.c5f19687.chunk.min.js": {
+    "file": "etheon_extracted/js/00a286fa3d54_windowScroll.c5f19687.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 652,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/environmentService.cc13fba6.chunk.min.js": {
+    "file": "etheon_extracted/js/efaffdfb0284_environmentService.cc13fba6.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2941,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/triggersAndReactions.9eecfa2f.chunk.min.js": {
+    "file": "etheon_extracted/js/c7e6fb8ed385_triggersAndReactions.9eecfa2f.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1271,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_11.6f189abe.chunk.min.js": {
+    "file": "etheon_extracted/js/76fba7d75e9d_group_11.6f189abe.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1077,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/imagePlaceholder.fe1edd16.chunk.min.js": {
+    "file": "etheon_extracted/js/6c73b2d89d09_imagePlaceholder.fe1edd16.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 754,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_32.6db08722.chunk.min.js": {
+    "file": "etheon_extracted/js/463073ccbe6c_group_32.6db08722.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 4933,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/group_23.db2ab488.chunk.min.js": {
+    "file": "etheon_extracted/js/219a0ff6848d_group_23.db2ab488.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 3896,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/wix-thunderbolt/dist/mobileFullScreen.6c6d1392.chunk.min.js": {
+    "file": "etheon_extracted/js/a43a84ff19ac_mobileFullScreen.6c6d1392.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 896,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements/1.15767.0/rb_dsgnsys.thunderbolt.manifest.min.json": {
+    "file": "etheon_extracted/data/900c76431190_rb_dsgnsys.thunderbolt.manifest.min.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 4181,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements/1.15767.0/rb_dsgnsys.corvid.manifest.min.json": {
+    "file": "etheon_extracted/data/f3ae2196b75c_rb_dsgnsys.corvid.manifest.min.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 5621,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements/1.15767.0/rb_wixui.corvid.manifest.min.json": {
+    "file": "etheon_extracted/data/8d10fabb6269_rb_wixui.corvid.manifest.min.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 12052,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements/1.15767.0/rb_wixui.thunderbolt.manifest.min.json": {
+    "file": "etheon_extracted/data/31856722cee0_rb_wixui.thunderbolt.manifest.min.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 44439,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_739519727f404d6384e5b749f2eb8541~mv2.png/v1/fill/w_142,h_141,q_75,enc_avif,quality_auto/259175_739519727f404d6384e5b749f2eb8541~mv2.png": {
+    "file": "etheon_extracted/images/d3316d29605e_259175_739519727f404d6384e5b749f2eb8541~mv2.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 5266,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/htmlparser2-xml.f574283c.bundle.min.js": {
+    "file": "etheon_extracted/js/cfd9abcf5095_htmlparser2-xml.f574283c.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 50632,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[SkipToContentButton].364f8c21.bundle.min.js": {
+    "file": "etheon_extracted/js/30879493f553_rb_wixui.thunderbolt[SkipToContentButton].364f8c21.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2552,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/wix-image-kit.90dfe90c.bundle.min.js": {
+    "file": "etheon_extracted/js/9c5b54a81f8a_wix-image-kit.90dfe90c.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 26243,
+    "status": 200
+  },
+  "https://www.etheongroup.ch/_api/tag-manager/api/v1/tags/sites/3b8251e0-b3dd-4442-b194-cea7712a116c?wixSite=false&htmlsiteId=0c41f29a-0c56-4ec7-9e4c-067b1da68856&language=en": {
+    "file": "etheon_extracted/data/4863658f3d0a_resource.json",
+    "type": "xhr",
+    "content_type": "application/json; charset=utf-8",
+    "size": 1723,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_menu.a2130362.bundle.min.js": {
+    "file": "etheon_extracted/js/fbfeba062aba_rb_wixui.thunderbolt_menu.a2130362.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 122543,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].775d7e94.bundle.min.js": {
+    "file": "etheon_extracted/js/a4dc582460a4_rb_wixui.thunderbolt[HeaderContainer_DefaultWithFillLayers].775d7e94.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 17730,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap.41ec6039.bundle.min.js": {
+    "file": "etheon_extracted/js/247b034d6c14_rb_wixui.thunderbolt_bootstrap.41ec6039.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 44135,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt_bootstrap-classic.ac3e8761.bundle.min.js": {
+    "file": "etheon_extracted/js/e2ae69eccde1_rb_wixui.thunderbolt_bootstrap-classic.ac3e8761.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 43620,
+    "status": 200
+  },
+  "blob:https://www.etheongroup.ch/d10cace0-167e-4b78-81a3-742681caae18": {
+    "file": "etheon_extracted/js/6f779496125d_resource.js",
+    "type": "script",
+    "content_type": "text/javascript;charset=utf-8",
+    "size": 240,
+    "status": 200
+  },
+  "blob:https://www.etheongroup.ch/124bf6c5-282a-40df-bf63-f6b37ef19300": {
+    "file": "etheon_extracted/js/e4673bdf4910_resource.js",
+    "type": "script",
+    "content_type": "text/javascript;charset=utf-8",
+    "size": 417,
+    "status": 200
+  },
+  "https://browser.sentry-cdn.com/7.120.3/bundle.tracing.es5.min.js": {
+    "file": "etheon_extracted/js/3a3886e34392_bundle.tracing.es5.min.js",
+    "type": "script",
+    "content_type": "application/javascript; charset=utf-8",
+    "size": 131854,
+    "status": 200
+  },
+  "https://frog.wix.com/panorama?src=11&evid=114700&sessionId=77dfd485-e4ce-48bb-b62b-b38f94a8acc4&platform=viewer&batchLength=100&batchSize=66023&batchItems=INFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+runThunderbolt-client+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+component_loader+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+thunderbolt-components-registry%2Fclient_download+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+component_loader+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+load_environment+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+load_environment+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+load_renderer+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadSiteFeatures_renderFeaturesOnly+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadSiteFeatures+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+thunderbolt-components-registry%2Fclient_download+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+createComponentsRegistryCSR+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+create_registry_viewer_client+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+create_registry_viewer_client+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+createComponentsRegistryCSR+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadSiteFeatures_renderFeaturesOnly+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadMasterPageFeaturesConfigs+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+buildLogger+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+execute-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+site-assets-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+fetchClientCss+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+fetchClientCss+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+ssrInternalCache-hit-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+site-assets-thunderbolt-features+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+execute-thunderbolt-features+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadMasterPageFeaturesConfigs+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadDynamicModel+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadSiteFeatures+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadDynamicModel+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+load_renderer+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+tb_client+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+componentsLibraries+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+componentsLibraries+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+componentLoaders+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+componentLoaders+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+container_get_thunderbolt+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+container_get_thunderbolt+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+thunderbolt_ready+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+features_appWillMount+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+structureAPI_addShellStructure+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_PageMountUnmount+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_DynamicStructureContainer+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_DivWithChildren+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+router_navigate+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+init_page+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+page_reflector+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+execute-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+site-assets-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+fetchClientCss+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+fetchClientCss+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadComponents-masterPage+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+appWillLoadPage_pageMountUnmountSubscriber+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+appWillLoadPage_pageTransitionsHandler+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+appWillLoadPage_platform+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+platform+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+ssrInternalCache-hit-thunderbolt-features+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+site-assets-thunderbolt-features+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+execute-thunderbolt-features+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadComponents-e6zct+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_PageMountUnmount+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_DynamicStructureContainer+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_DivWithChildren+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+structureAPI_addShellStructure+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_MasterPage+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_BackgroundGroup+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_Anchor+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_SkipToContentButton+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_HeaderContainer_DefaultWithFillLayers+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_StylableHorizontalMenu_WrapColumn+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_PagesContainer+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_PageGroup+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_FooterContainer_DefaultScreen+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_Page_TransparentPageSkin+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+Load_Component_Module%3A_PageBackground+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+page_reflector+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+appWillLoadPage_pageMountUnmountSubscriber+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+appWillLoadPage_pageTransitionsHandler+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+platform+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentIdsRegistryLoader+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentIdsRegistryLoader+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_pageWillMountPropsExtender+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_pageWillMountPropsExtender+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentWillMount+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentWillMount+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_svgLoader+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+loadSvgContent%3Aclient-first-page+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_triggersAndReactions+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_triggersAndReactions+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_PageReflector+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_ooiWaitLoadableReady+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_ooiWaitLoadableReady+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_ooiLoadStaticCSSPageWillMountClient+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_ooiLoadStaticCSSPageWillMountClient+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_seo-page+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_seo-page+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentIdsRegistryLoader+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentIdsRegistryLoader+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_pageWillMountPropsExtender+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_pageWillMountPropsExtender+FINISH%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentWillMount+START%2CINFO%7Ccom.wixpress.html-client.wix-thunderbolt%7Cthunderbolt%7CPanorama+pageWillMount_componentWillMount+FINISH&_=1798689486736": {
+    "file": "etheon_extracted/images/f48d9cc08ace_resource.gif",
+    "type": "image",
+    "content_type": "image/gif",
+    "size": 43,
+    "status": 200
+  },
+  "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-BiQkA648.js": {
+    "file": "etheon_extracted/js/2dc80322fd32_setupContext-BiQkA648.js",
+    "type": "script",
+    "content_type": "text/javascript",
+    "size": 98,
+    "status": 200
+  },
+  "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js": {
+    "file": "etheon_extracted/js/445bf023b180_setupContext-DcZmzUDt.js",
+    "type": "script",
+    "content_type": "text/javascript",
+    "size": 32422,
+    "status": 200
+  },
+  "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22b2e8b4cb-1799-4b3c-bace-d55b503f7334%22%3A%2246%22%7D&beckyExperiments=.DatePickerPortal%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CplatformGhostSlotChildren%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5727.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.etheongroup.ch&fileId=d8c22843.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=sl-si&metaSiteId=3b8251e0-b3dd-4442-b194-cea7712a116c&module=thunderbolt-platform&originalLanguage=en&pageId=259175_ab6ec5836819268dbef5bdc2f6c248d1_153.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=0c41f29a-0c56-4ec7-9e4c-067b1da68856&siteRevision=153&staticHTMLComponentUrl=https%3A%2F%2Fwww-etheongroup-ch.filesusr.com%2F&viewMode=desktop": {
+    "file": "etheon_extracted/data/6f93c8733ef4_resource.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 73189,
+    "status": 200
+  },
+  "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22b2e8b4cb-1799-4b3c-bace-d55b503f7334%22%3A%2246%22%7D&beckyExperiments=.DatePickerPortal%2C.FreemiumBannerOdeditor%2C.TextInputAutoFillFix%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.addIdAsClassName%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.splitSlotSelectors%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useWowImageInFastGallery%2CmenuDropdownHugContent%2CplatformGhostSlotChildren%2CtpaBrandFonts&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&dfCk=6&dfVersion=1.5727.0&editorName=Unknown&experiments=dm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.etheongroup.ch&fileId=d8c22843.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isPremiumDomain=true&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&locale=sl-si&metaSiteId=3b8251e0-b3dd-4442-b194-cea7712a116c&module=thunderbolt-platform&originalLanguage=en&pageId=259175_504cb200dd0c83bea5ee10f596fd9b22_152.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15767.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=0c41f29a-0c56-4ec7-9e4c-067b1da68856&siteRevision=153&staticHTMLComponentUrl=https%3A%2F%2Fwww-etheongroup-ch.filesusr.com%2F&viewMode=desktop": {
+    "file": "etheon_extracted/data/1f0a224d59bf_resource.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 5449,
+    "status": 200
+  },
+  "https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/web-mcp-xvlfpkiR.js": {
+    "file": "etheon_extracted/js/b04044807f70_web-mcp-xvlfpkiR.js",
+    "type": "script",
+    "content_type": "text/javascript",
+    "size": 818544,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/auto-frontend-modules/1.6238.0/webworker/manifest-worker.min.json": {
+    "file": "etheon_extracted/data/7f27e8f7ebd6_manifest-worker.min.json",
+    "type": "fetch",
+    "content_type": "application/json",
+    "size": 154,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[Container_DefaultAreaSkin].3eaf4c42.bundle.min.js": {
+    "file": "etheon_extracted/js/884866334771_rb_wixui.thunderbolt[Container_DefaultAreaSkin].3eaf4c42.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 4953,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[ClassicSection].293e7a66.bundle.min.js": {
+    "file": "etheon_extracted/js/7388262215d7_rb_wixui.thunderbolt[ClassicSection].293e7a66.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 16219,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[FiveGridLine_SolidLine].76fd72e8.bundle.min.js": {
+    "file": "etheon_extracted/js/f435e85b80e5_rb_wixui.thunderbolt[FiveGridLine_SolidLine].76fd72e8.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2730,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[VerticalLine_ClassicVerticalSolidLine].420f564d.bundle.min.js": {
+    "file": "etheon_extracted/js/4df81c58f08f_rb_wixui.thunderbolt[VerticalLine_ClassicVerticalSolidLine].420f564d.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 2886,
+    "status": 200
+  },
+  "https://static.parastorage.com/unpkg/requirejs-bolt@2.3.6/requirejs.min.js": {
+    "file": "etheon_extracted/js/32c0843a2813_requirejs.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 17493,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/editor-elements-library/dist/thunderbolt/rb_wixui.thunderbolt[StripColumnsContainer_Default].fd807010.bundle.min.js": {
+    "file": "etheon_extracted/js/cb9db858e223_rb_wixui.thunderbolt[StripColumnsContainer_Default].fd807010.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 12955,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/pro-gallery-tpa/1.1544.0/WixProGalleryViewerWidget.bundle.min.js": {
+    "file": "etheon_extracted/js/4ab609cabc1e_WixProGalleryViewerWidget.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 1144678,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_b67220a18ecc4e0e85737b732a0ce3d7~mv2.png/v1/fill/w_179,h_180,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IGOR%20GREGOR%C4%8CI%C4%8C.png": {
+    "file": "etheon_extracted/images/5d361e00a70c_IGOR%20GREGOR%C4%8CI%C4%8C.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 3496,
+    "status": 200
+  },
+  "https://static.wixstatic.com/media/259175_e38a450771c749209ca09d366b2f8de6~mv2.png/v1/crop/x_0,y_69,w_1024,h_1034/fill/w_179,h_181,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DORIAN%20MARGETI%C4%86.png": {
+    "file": "etheon_extracted/images/4f1289714062_DORIAN%20MARGETI%C4%86.png",
+    "type": "image",
+    "content_type": "image/avif",
+    "size": 4161,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/form-app/1.3460.0/FormViewerWidgetNoCss.bundle.min.js": {
+    "file": "etheon_extracted/js/e9b94e961804_FormViewerWidgetNoCss.bundle.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 894635,
+    "status": 200
+  },
+  "https://static.parastorage.com/services/pro-gallery-tpa/5bf8017d85ec476a49d86503e373efb3c5a762e13166e61b71c590dd/client-viewer/AsyncEventHandler.chunk.min.js": {
+    "file": "etheon_extracted/js/8eb145e0f269_AsyncEventHandler.chunk.min.js",
+    "type": "script",
+    "content_type": "application/javascript",
+    "size": 5867,
+    "status": 200
+  }
+}
